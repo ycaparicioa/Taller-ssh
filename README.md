@@ -8,16 +8,45 @@ Generar y gestionar pares de llaves criptográficas (RSA/Ed25519).
 Configurar un servidor remoto para permitir acceso mediante llaves públicas.
 
 Paso 1: Criptografía Asimétrica 
-Se generó el par de llaves para evitar el uso de contraseñas inseguras:
-<img width="405" height="42" alt="image" src="https://github.com/user-attachments/assets/be86dec7-b54c-4c88-a2b4-e412cf0dbdc6" />
 
-Paso 2: Creación del Túnel Seguro
-Para conectar el servicio remoto con el entorno local, se diseñó el siguiente túnel:
+Acceso a la consola del servidor remoto:
 
-<img width="431" height="30" alt="image" src="https://github.com/user-attachments/assets/5687b715-68ec-48de-b070-d4c63ac9dd91" />
+<img width="1477" height="123" alt="image" src="https://github.com/user-attachments/assets/213ef23a-df1f-4d4e-8ac5-59053abfc30b" />
 
-Paso 3: Script de Validación
 
-<img width="498" height="283" alt="image" src="https://github.com/user-attachments/assets/5a15db08-317e-4833-ae11-974fad1294ff" />
+Configuración del servidor node.js 
 
-Durante la realización del taller, se presentaron limitaciones técnicas relacionadas con la virtualización de hardware (BIOS/WSL2) en el equipo local. No obstante, se validó la lógica de red y la configuración de seguridad mediante la simulación de servicios en la interfaz de loopback, cumpliendo con los requerimientos conceptuales de la asignatura.
+<img width="1117" height="706" alt="image" src="https://github.com/user-attachments/assets/9414d40d-13f3-4127-a186-116269487410" />
+
+Ejecución de solicitudes
+
+Registro 
+
+<img width="998" height="89" alt="image" src="https://github.com/user-attachments/assets/7192e81d-d433-483e-8f15-d10252f420e9" />
+
+Login
+
+<img width="1605" height="499" alt="image" src="https://github.com/user-attachments/assets/7313e74d-9df1-4b6b-b983-4c57da56fcfd" />
+
+Token
+
+<img width="1330" height="203" alt="image" src="https://github.com/user-attachments/assets/73fbfc8b-eee2-434a-90d0-14d3bf174494" />
+
+Crear tareas 
+
+<img width="1622" height="487" alt="image" src="https://github.com/user-attachments/assets/8daa6b31-0c99-4f27-ac16-04a9ea38693a" />
+
+Validación, Endpoint, PUT y DELETE
+
+Crear tareas: 
+
+<img width="1628" height="474" alt="image" src="https://github.com/user-attachments/assets/e7c32b50-8b29-4150-ae53-c89debb4efc3" />
+
+PUT:
+
+<img width="1602" height="641" alt="image" src="https://github.com/user-attachments/assets/188751f1-42b6-43c4-a79d-3f5331bcfc3b" />
+
+DELETE: 
+
+<img width="1626" height="135" alt="image" src="https://github.com/user-attachments/assets/3d49a828-8434-411e-ab09-52b19f6ca002" />
+
